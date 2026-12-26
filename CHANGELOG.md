@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-29)
+## Unreleased (2026-12-26)
 
 <section class="commits">
 
@@ -12,6 +12,9 @@
 
 <details>
 
+-   [`7740cb5`](https://github.com/stdlib-js/stdlib/commit/7740cb5c33f32ef6cab7bea7f5d857a5f7221cd7) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`20f6c06`](https://github.com/stdlib-js/stdlib/commit/20f6c06c8b72f4bf9ad3c3d786b7a702310c33c4) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`56b378d`](https://github.com/stdlib-js/stdlib/commit/56b378d69c11b8fda0825da726d5f363bd9974fe) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`033a6b3`](https://github.com/stdlib-js/stdlib/commit/033a6b37e0475fca13fac8bc1f9955273d809a37) - **docs:** use dedicated zero-dimensional tensor constructor in `stats/base/ndarray/stdev` [(#16978)](https://github.com/stdlib-js/stdlib/pull/16978) _(by Suryansh Seth)_
 -   [`1ba3724`](https://github.com/stdlib-js/stdlib/commit/1ba37246a4f68a546b4f9d126a9ce6723beaae05) - **refactor:** remove unnecessary generics _(by Athan Reines)_
 -   [`dce1831`](https://github.com/stdlib-js/stdlib/commit/dce18312592c7a86a838fae3f6c594ca2c69f7d0) - **chore:** modernize examples and benchmarks _(by Athan Reines)_
